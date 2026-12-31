@@ -1,0 +1,22 @@
+{
+  "name": "@calcarena/config",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./tsconfig/base.json": "./tsconfig/base.json",
+    "./tsconfig/nextjs.json": "./tsconfig/nextjs.json",
+    "./tsconfig/react-library.json": "./tsconfig/react-library.json",
+    "./tailwind": "./tailwind/tailwind.config.ts",
+    "./eslint": "./eslint/base.mjs"
+  },
+  "dependencies": {
+    "eslint": "^9.27.0",
+    "typescript-eslint": "^8.33.0"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.3"
+  }
+}
+
